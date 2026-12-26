@@ -12,6 +12,6 @@ I design and build websites for independent businesses and community groups in L
 
 **[Talk to TJ](https://teejmcgovern.com/work/talk-to-tj)** · I built a voice version of my portfolio. Try asking the AI how I got into coding, then ask about the first app I wanted to build.
 
-**[ValleyPAA](https://teejmcgovern.com/work/valleypaa)** · I built a calendar volunteers can update themselves. My favorite detail is [what happens when you open an old event link](https://github.com/ThomasJMcGovern/sfvypaa/blob/main/apps/web/src/app/upcoming-events/%5Bslug%5D/page.tsx#L98-L135).
+**[ValleyPAA](https://teejmcgovern.com/work/valleypaa)** · I built a calendar volunteers can update themselves. My favorite detail is [what happens when you open an old event link](https://github.com/ThomasJMcGovern/sfvypaa/blob/main/apps/web/src/app/upcoming-events/%5Bslug%5D/page.tsx#L98-L184).
 
 [See my work](https://teejmcgovern.com/work) · [Tell me about your idea](https://teejmcgovern.com/contact)
