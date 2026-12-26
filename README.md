@@ -14,6 +14,6 @@ I design and build websites for independent businesses and community groups in L
 
 **[ValleyPAA](https://teejmcgovern.com/work/valleypaa)** · I built a calendar volunteers can update themselves. My favorite detail is [what happens when you open an old event link](https://github.com/ThomasJMcGovern/sfvypaa/blob/main/apps/web/src/app/upcoming-events/%5Bslug%5D/page.tsx#L98-L184).
 
-**Try the demos** · [Talk to TJ](https://thomasjmcgovern.github.io/talk-to-tj/) · [All Media](https://thomasjmcgovern.github.io/all-media/) · [Graffiti Turf War](https://thomasjmcgovern.github.io/graffiti-turf-war/)
+**Try my work** · [Talk to TJ](https://thomasjmcgovern.github.io/talk-to-tj/) · [All Media](https://thomasjmcgovern.github.io/all-media/) · [Play Graffiti Turf War](https://graffiti-turf-war-production.up.railway.app/)
 
 [See my work](https://teejmcgovern.com/work) · [Tell me about your idea](https://teejmcgovern.com/contact)
