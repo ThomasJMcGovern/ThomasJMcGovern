@@ -3,9 +3,9 @@
 I design and build websites for independent businesses and community groups in Los Angeles. A website you could interview got me my start at ProRata.ai, where I built the frontend for the first version of [Gist GEO](https://teejmcgovern.com/work/gist-geo) with my team.
 
 <p align="center">
-  <a href="https://teejmcgovern.com/work/imp-of-the-perverse"><img src="./assets/imp-of-the-perverse.webp" width="28%" alt="Imp of the Perverse — Giovanni’s rack of hand-dyed jackets"></a>
-  <a href="https://teejmcgovern.com/work/talk-to-tj"><img src="./assets/talk-to-tj.webp" width="35.6%" alt="Talk to TJ — a voice portfolio you can interview"></a>
-  <a href="https://teejmcgovern.com/work/valleypaa"><img src="./assets/valleypaa.webp" width="33.2%" alt="ValleyPAA — the community calendar and publishing project"></a>
+  <a href="https://teejmcgovern.com/work/imp-of-the-perverse"><img src="https://teejmcgovern.com/studio/media/grid-imp-of-the-perverse.webp" width="28%" alt="Imp of the Perverse — Giovanni’s rack of hand-dyed jackets"></a>
+  <a href="https://teejmcgovern.com/work/talk-to-tj"><img src="https://teejmcgovern.com/studio/media/grid-talk-to-tj.webp" width="35.6%" alt="Talk to TJ — a voice portfolio you can interview"></a>
+  <a href="https://teejmcgovern.com/work/valleypaa"><img src="https://teejmcgovern.com/studio/media/grid-valleypaa.webp" width="33.2%" alt="ValleyPAA — the community calendar and publishing project"></a>
 </p>
 
 **[Imp of the Perverse](https://teejmcgovern.com/work/imp-of-the-perverse)** · I designed Giovanni’s storefront around a photo of his hand-dyed jackets. He still runs the shop in Shopify.
