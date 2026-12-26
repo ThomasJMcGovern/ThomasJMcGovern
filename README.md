@@ -16,4 +16,6 @@ I design and build websites for independent businesses and community groups in L
 
 **Try my work** · [Talk to TJ](https://teejmcgovern.com/work/talk-to-tj#ask-anything) · [All Media](https://teejmcgovern.com/#all-media) · [Play Graffiti Turf War](https://graffiti-turf-war-production.up.railway.app/)
 
+**Interactive demos** · [Synergetic’s two inboxes](https://thomasjmcgovern.github.io/synergetic-inboxes/) · [Amelia’s portfolio collections](https://thomasjmcgovern.github.io/amelia-portfolio/) · [Bitwise Display](https://thomasjmcgovern.github.io/BitwiseDisplay/)
+
 [See my work](https://teejmcgovern.com/work) · [Tell me about your idea](https://teejmcgovern.com/contact)
